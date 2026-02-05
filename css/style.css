@@ -1,0 +1,36 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.body {
+  background: url("../img/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.board {
+  background: linear-gradient(rgb(26, 113, 45), rgb(73, 179, 80));
+  width: 90vmin;
+  height: 92vmin;
+  border: 2px solid black;
+
+  display: grid;
+  grid-template-rows: repeat(18, 1fr);
+  grid-template-columns: repeat(18, 1fr);
+}
+
+.head{
+  background-color: red;
+
+}
+
+.food{
+  background-color: rgb(147, 163, 56);
+}
